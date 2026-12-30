@@ -1,0 +1,1 @@
+# egypt-fx-gold-tracker
